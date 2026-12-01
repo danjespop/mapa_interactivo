@@ -1,1 +1,1 @@
-window.ATLAS_VERSION='1 dic 2026 (412ab5f7)';
+window.ATLAS_VERSION='1 dic 2026 (112c6aae)';
