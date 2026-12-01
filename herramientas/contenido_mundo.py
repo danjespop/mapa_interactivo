@@ -230,7 +230,6 @@ ASI = dict(
         _zona('Montes Stanovoi', 'Cordillera', 'relieve', 'monte', L([(118, 56.5), (125, 56), (132, 57)], 100), 'Montañas del este de Siberia.'),
         _zona('Montes de Cherski', 'Cordillera', 'relieve', 'monte', L([(128, 67.5), (140, 66), (147, 63.5)], 130), 'Montañas del noreste de Siberia.'),
         _zona('Montes Urales', 'Cordillera', 'relieve', 'monte', L([(59, 51.8), (58.5, 55), (59.5, 60), (60, 64), (65, 67.5)], 70), 'Separan Asia de Europa.'),
-        _zona('Gran Llanura Europea', 'Llanura', 'relieve', 'llano', A([(25, 56), (30, 60), (42, 61), (52, 57), (47, 51.5), (30, 52)]), 'Llanura al oeste de los Urales, ya en Europa.', lab=(39, 56)),
 
         _zona('Península de Guida', 'Península', 'costa', 'costa', P(77.5, 70, 180), 'Península del norte de Siberia.', 'N'),
         _zona('Península de Anatolia', 'Península', 'costa', 'costa', P(33.5, 39, 380), 'Península del oeste de Asia, ocupada por Turquía.', 'C'),
