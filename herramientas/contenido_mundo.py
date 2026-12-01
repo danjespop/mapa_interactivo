@@ -171,8 +171,9 @@ AFR = dict(
     ],
     items=[
         _zona('Montes Atlas', 'Cordillera', 'relieve', 'monte', L([(-8.5, 31), (-4, 33.5), (2, 35), (8, 35.8)], 120), 'Cordillera del noroeste de África.'),
-        _zona('Meseta del Sáhara', 'Meseta', 'relieve', 'meseta', A([(-13, 27), (0, 31), (15, 30), (31, 28), (33, 20), (20, 16), (0, 16.5), (-14, 19)]), 'Gran meseta del norte de África, ocupada por el desierto cálido más grande del mundo.', lab=(-6, 21.5), marco=1),
-        _zona('Macizo de Ahaggar', 'Macizo', 'relieve', 'monte', P(6, 23.3, 290), 'Macizo montañoso en medio del Sáhara.', 'N'),
+        _zona('Sáhara', 'Desierto', 'relieve', 'meseta', A([(-13, 27), (0, 31), (15, 30), (31, 28), (33, 20), (20, 16), (0, 16.5), (-14, 19)]), 'El desierto cálido más grande del mundo.', lab=(-6, 21.5), marco=1),
+        _zona('Mesetas del Sáhara', 'Mesetas', 'relieve', 'meseta', A([(-0.5, 29.8), (4, 30.2), (9.5, 27.8), (11.2, 24.8), (9.2, 24.2), (7.5, 26.2), (3.5, 27.2), (0, 27.2)]), 'Mesetas de roca en el centro del desierto, como las de Tademaït y Tassili n\'Ajjer.', lab=(4.5, 28.7)),
+        _zona('Macizo de Ahaggar', 'Macizo', 'relieve', 'monte', P(6, 23.3, 290), 'Macizo montañoso en medio del Sáhara.', 'S'),
         _zona('Macizo de Tibesti', 'Macizo', 'relieve', 'monte', P(18, 21, 250), 'Macizo volcánico del Sáhara.', 'N'),
         _zona('Meseta de Darfur', 'Meseta', 'relieve', 'meseta', P(24.2, 13, 220), 'Meseta alta del oeste de Sudán.', 'S'),
         _zona('Macizo Etíope', 'Macizo', 'relieve', 'monte', P(39, 10, 400), 'Tierras altas de Etiopía.', 'C'),
